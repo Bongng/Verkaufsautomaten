@@ -1,6 +1,6 @@
 # Verkaufsautomaten
 
-Eine mehrschichtige, nebenläufige und getestete Java-Anwendung zur Verwaltung eines Verkaufsautomaten (Automat) mit begrenzter Kapazität für Kuchen und deren Hersteller\*innen.
+Eine mehrschichtige, nebenläufige und getestete Java-Anwendung zur Verwaltung eines Verkaufsautomaten mit begrenzter Kapazität für Kuchen und deren Hersteller\*innen.
 
 ## Funktionsübersicht
 
@@ -95,10 +95,3 @@ Alle Simulationen akzeptieren `0` als gültige Kapazität und laufen ohne künst
   * *Aufruf:* `java ... <Kapazität> <Anzahl_n>`
 * **Simulation 3:** *n* Produzenten, *n* Konsumenten (löschen ältestes Inspektionsdatum) und *n* Inspektoren, synchronisiert via `wait`/`notify` (bzw. `await`/`signal`). Ein einzelner Monitor-Thread gibt periodisch den Gesamtzustand aus.
   * *Aufruf:* `java ... <Kapazität> <Anzahl_n> <Intervall_ms>`
-
----
-
-## Qualitätssicherung & Konventionen
-
-* **Unit-Tests:** Deterministisch, schnell, isoliert (kein I/O, kein Netzwerk, keine Threads/Sleeps) und mit genau einer falsifizierbaren Zusicherung pro Testfall.
-* **Quellenkennzeichnung:** Übernommener Code (ab 3 zusammenhängenden Anweisungen) ist im Quellcode durch `// QUELLE: <Quelle>` und `// QUELLE ENDE` markiert. Unit-Tests wurden vollständig ohne KI-Unterstützung erstellt.
